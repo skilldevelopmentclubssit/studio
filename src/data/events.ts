@@ -11,6 +11,12 @@ export const events: Event[] = [
       'Join us for the annual InnovateTech Conference, where industry leaders and students come together to discuss the future of technology. This full-day event includes keynote speeches, panel discussions, and networking opportunities. Lunch will be provided. Don\'t miss out on the chance to connect with pioneers in fields like AI, blockchain, and quantum computing.',
     category: 'Tech',
     image: 'https://picsum.photos/600/400?random=1',
+    participants: 150,
+    rating: 4.8,
+    reviews: [
+      { user: 'Alex', rating: 5, comment: 'Amazing conference!' },
+      { user: 'Beth', rating: 4, comment: 'Great speakers, but lunch was average.' },
+    ],
   },
   {
     id: '2',
@@ -23,6 +29,9 @@ export const events: Event[] = [
     category: 'Sports',
     image: 'https://picsum.photos/600/400?random=2',
     registered: true,
+    participants: 1250,
+    rating: 4.9,
+    reviews: [{ user: 'Charlie', rating: 5, comment: 'Electric atmosphere!' }],
   },
   {
     id: '3',
@@ -34,6 +43,9 @@ export const events: Event[] = [
       'Experience a magical evening under the stars at our annual Art & Music Festival. Featuring live bands, student art exhibitions, and interactive installations. A perfect way to unwind and appreciate the creative talent on our campus.',
     category: 'Cultural',
     image: 'https://picsum.photos/600/400?random=3',
+    participants: 450,
+    rating: 4.6,
+    reviews: [{ user: 'Diana', rating: 5, comment: 'So much fun!' }],
   },
   {
     id: '4',
@@ -46,6 +58,9 @@ export const events: Event[] = [
     category: 'Tech',
     image: 'https://picsum.photos/600/400?random=4',
     registered: true,
+    participants: 45,
+    rating: 4.7,
+    reviews: [{ user: 'Ethan', rating: 5, comment: 'Learned a lot!' }],
   },
   {
     id: '5',
@@ -57,6 +72,9 @@ export const events: Event[] = [
       'Run for your department! The annual 5K marathon is here. Whether you are a seasoned runner or a beginner, come and participate for fitness and fun. All participants will receive a certificate and a t-shirt.',
     category: 'Sports',
     image: 'https://picsum.photos/600/400?random=5',
+    participants: 300,
+    rating: 4.5,
+    reviews: [{ user: 'Fiona', rating: 4, comment: 'Well organized.' }],
   },
   {
     id: '6',
@@ -68,6 +86,9 @@ export const events: Event[] = [
       'Taste the world without leaving campus! The International Food Fair features stalls from various student cultural societies, offering authentic cuisine from their home countries. A feast for your taste buds!',
     category: 'Cultural',
     image: 'https://picsum.photos/600/400?random=6',
+    participants: 800,
+    rating: 4.8,
+    reviews: [{ user: 'George', rating: 5, comment: 'The food was incredible!' }],
   },
   {
     id: '7',
@@ -79,6 +100,9 @@ export const events: Event[] = [
       'Got a million-dollar idea? Pitch it to a panel of venture capitalists and angel investors. The best pitch wins seed funding and mentorship. This is a great opportunity for aspiring entrepreneurs to get noticed.',
     category: 'Tech',
     image: 'https://picsum.photos/600/400?random=7',
+    participants: 90,
+    rating: 4.7,
+    reviews: [{ user: 'Hannah', rating: 5, comment: 'Inspiring pitches.' }],
   },
   {
     id: '8',
@@ -90,5 +114,8 @@ export const events: Event[] = [
       'Witness the power of words at the Poetry Slam Championship. Top student poets will perform their original work, competing for the title of Campus Slam Champion. A night of emotion, rhythm, and raw talent.',
     category: 'Cultural',
     image: 'https://picsum.photos/600/400?random=8',
+    participants: 120,
+    rating: 4.9,
+    reviews: [{ user: 'Ian', rating: 5, comment: 'Absolutely moved.' }],
   },
 ];

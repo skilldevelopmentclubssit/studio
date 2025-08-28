@@ -8,4 +8,7 @@ export type Event = {
   category: 'Tech' | 'Sports' | 'Cultural';
   image: string;
   registered?: boolean;
+  participants?: number;
+  rating?: number;
+  reviews?: { user: string; rating: number; comment: string }[];
 };

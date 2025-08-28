@@ -11,6 +11,8 @@ import {
   SidebarMenuItem,
   SidebarMenuButton,
   SidebarFooter,
+  SidebarGroup,
+  SidebarGroupLabel,
 } from '@/components/ui/sidebar';
 import {
   Home,
@@ -20,6 +22,7 @@ import {
   Wrench,
   Sigma,
   MessageCircle,
+  Shield,
 } from 'lucide-react';
 import { Separator } from '@/components/ui/separator';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
@@ -27,7 +30,7 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 export function MainNav() {
   const pathname = usePathname();
 
-  const isActive = (path: string) => pathname === path;
+  const isActive = (path: string) => pathname === path || (path !== '/' && pathname.startsWith(path));
 
   return (
     <>
@@ -44,7 +47,7 @@ export function MainNav() {
           <SidebarMenuItem>
             <SidebarMenuButton
               asChild
-              isActive={isActive('/')}
+              isActive={isActive('/') && pathname === '/'}
               tooltip="Events"
             >
               <Link href="/">
@@ -77,18 +80,33 @@ export function MainNav() {
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
-          <SidebarMenuItem>
-            <SidebarMenuButton
-              asChild
-              isActive={isActive('/admin/summarize')}
-              tooltip="AI Tools"
-            >
-              <Link href="/admin/summarize">
-                <Sparkles />
-                <span>AI Tools</span>
-              </Link>
-            </SidebarMenuButton>
-          </SidebarMenuItem>
+          <SidebarGroup>
+             <SidebarGroupLabel>Admin</SidebarGroupLabel>
+             <SidebarMenuItem>
+                <SidebarMenuButton
+                  asChild
+                  isActive={isActive('/admin/dashboard')}
+                  tooltip="Admin Dashboard"
+                >
+                  <Link href="/admin/dashboard">
+                    <Shield />
+                    <span>Dashboard</span>
+                  </Link>
+                </SidebarMenuButton>
+              </SidebarMenuItem>
+              <SidebarMenuItem>
+                <SidebarMenuButton
+                  asChild
+                  isActive={isActive('/admin/summarize')}
+                  tooltip="AI Tools"
+                >
+                  <Link href="/admin/summarize">
+                    <Sparkles />
+                    <span>AI Tools</span>
+                  </Link>
+                </SidebarMenuButton>
+              </SidebarMenuItem>
+          </SidebarGroup>
         </SidebarMenu>
       </SidebarContent>
       <SidebarFooter className="p-4">
