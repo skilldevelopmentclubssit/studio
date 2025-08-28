@@ -19,6 +19,7 @@ import {
   User,
   Wrench,
   Sigma,
+  MessageCircle,
 } from 'lucide-react';
 import { Separator } from '@/components/ui/separator';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
@@ -61,6 +62,18 @@ export function MainNav() {
               <Link href="/dashboard">
                 <LayoutDashboard />
                 <span>Dashboard</span>
+              </Link>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+           <SidebarMenuItem>
+            <SidebarMenuButton
+              asChild
+              isActive={isActive('/community')}
+              tooltip="Community"
+            >
+              <Link href="/community">
+                <MessageCircle />
+                <span>Community</span>
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
